@@ -1,0 +1,27 @@
+INFO:     127.0.0.1:49349 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49354 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49355 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51923 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51924 - "POST /api/video/upload HTTP/1.1" 201 Created
+No hostname was supplied. Reverting to default 'localhost'
+Task app.workers.tasks.process_video[b0a582ec-5bd5-45fa-9b85-5e74f7667f15] succeeded in 0.0s: {'video_id': 2, 'status': 'processed'}
+INFO:     127.0.0.1:51925 - "POST /api/video/2/process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53017 - "GET /api/video/2/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53018 - "GET /api/video/2/timeline HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55780 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55780 - "OPTIONS /api/auth/login HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:59300 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58633 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58633 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56122 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56122 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56122 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56122 - "OPTIONS /api/auth/login HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:52037 - "OPTIONS /api/auth/login HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:52037 - "OPTIONS /api/auth/login HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:52037 - "OPTIONS /api/auth/login HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:52037 - "OPTIONS /api/auth/login HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:52037 - "OPTIONS /api/auth/login HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:52037 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55313 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55313 - "OPTIONS /api/auth/login HTTP/1.1" 400 Bad Request
